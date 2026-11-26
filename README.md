@@ -1,5 +1,9 @@
-# Fish Identifier Models.
+# Fish Identifier Model
 
-Python CNN made in Anaconda with Tensorflow.
+A 2020 Python convolutional neural network, trained in Anaconda with TensorFlow, to identify fish from a custom image dataset I collected.
 
-This Model uses a data set I created. It's URL is availble in the code.
+The working notebook is `pAIrate_gpu_12.1.ipynb`. This is a learning / research snapshot from 2020, not a production model, and is kept here as a public example of that work.
+
+## Open the notebook
+
+Use Jupyter or any notebook viewer that can read `.ipynb` files. The dataset URL used at the time is in the notebook.
