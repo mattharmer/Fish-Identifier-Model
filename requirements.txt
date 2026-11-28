@@ -1,0 +1,11 @@
+# Python 3.7 (notebook metadata: 3.7.7). TensorFlow 2.1.0 does not support Python 3.8+.
+# Pins match the 2020 stack used in pAIrate_gpu_12.1.ipynb and are compatible with TF 2.1.
+
+tensorflow==2.1.0
+tensorflow-hub==0.7.0
+tensorflow-datasets==2.1.0
+numpy==1.18.5
+matplotlib==3.1.3
+Pillow==7.1.2
+scikit-learn==0.22.2.post1
+opencv-python==4.2.0.32
